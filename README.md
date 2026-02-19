@@ -10,7 +10,7 @@
 
 **Aplicação React para explorar, buscar e salvar filmes favoritos consumindo a API do TMDB (The Movie Database).**
 
-[🚀 Demo ao Vivo](#) · [📖 Documentação](#funcionalidades) · [🐛 Reportar Bug](../../issues)
+[🚀 Demo ao Vivo](https://cinetrack-cmzp.vercel.app/) · [📖 Documentação](#funcionalidades) · [🐛 Reportar Bug](../../issues)
 
 </div>
 
@@ -18,6 +18,8 @@
 
 ## 📸 Screenshots
 
+<img width="1869" height="946" alt="Screenshot 2026-02-18 at 21-06-20 CineTrack - Catálogo de Filmes" src="https://github.com/user-attachments/assets/e394e8fa-0286-4beb-adeb-51e45df07490" />
+<img width="1869" height="946" alt="Screenshot 2026-02-18 at 21-06-36 CineTrack - Catálogo de Filmes" src="https://github.com/user-attachments/assets/e62f64c3-fef9-488c-b10e-35d929e04aab" />
 
 
 ## ✨ Funcionalidades
