@@ -18,7 +18,7 @@
 
 ## 📸 Screenshots
 
-> *Adicione screenshots da aplicação aqui após rodar o projeto localmente*
+
 
 ## ✨ Funcionalidades
 
@@ -63,7 +63,7 @@
 
 ```bash
 # Clone o repositório
-git clone https://github.com/SEU_USUARIO/cinetrack.git
+git clone https://github.com/joaosousa51/cinetrack.git
 
 # Entre na pasta do projeto
 cd cinetrack
@@ -156,15 +156,6 @@ Este projeto consome a [TMDB API](https://developers.themoviedb.org/3) (The Movi
 - **Responsividade** — Mobile-first com Tailwind CSS
 - **Clean Code** — Código limpo e bem organizado
 
-## 📊 Funcionalidades Futuras (Roadmap)
-
-- [ ] Séries de TV (TV Shows)
-- [ ] Busca por ator/diretor
-- [ ] Lista "Assistir depois"
-- [ ] Avaliação pessoal com estrelas
-- [ ] PWA (Progressive Web App)
-- [ ] Testes com Vitest e Testing Library
-- [ ] Deploy na Vercel
 
 ## 🤝 Contribuindo
 
@@ -178,6 +169,6 @@ Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para ma
 
 <div align="center">
 
-Feito com ❤️ por **[Seu Nome](https://github.com/SEU_USUARIO)**
+Feito com ❤️ por **[João Victor Teixeira Sousa](https://github.com/joaosousa51)**
 
 </div>
